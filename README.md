@@ -2,8 +2,6 @@
 
 FMart is a Django and PostgreSQL furniture storefront. It includes a searchable catalogue, INR pricing, product discounts, a shopping cart, checkout, order history, and Django admin.
 
-FMart builds on [Bohdan Kukuruza’s E-Commerce Web Application](https://github.com/bohdankukuruza/Web-App). The FMart changes add storefront branding and localisation, customer information pages, INR order currency, and a local test-card checkout.
-
 ## Run locally on Windows
 
 Install Python 3.12 and PostgreSQL. Create an empty PostgreSQL database named `webapp` and use a PostgreSQL role that owns it. Run these commands from the project directory in PowerShell.
