@@ -1,0 +1,48 @@
+{% extends "base.html" %}
+
+{% block css %}
+<style>
+    .store-information section { scroll-margin-top: 8rem; }
+    .store-information { max-width: 48rem; }
+</style>
+{% endblock %}
+
+{% block content %}
+<article class="container py-5 store-information">
+    <h1>FMart store information</h1>
+    <p>Find information about shopping with FMart, current offers and store updates.</p>
+
+    <section class="mt-4" id="returns">
+        <h2>Returns</h2>
+        <p>Returns are currently unavailable.</p>
+    </section>
+    <section class="mt-4" id="privacy">
+        <h2>Privacy and data protection</h2>
+        <p>Checkout asks for contact and delivery details. Enter only the information requested for your order.</p>
+    </section>
+    <section class="mt-4" id="terms">
+        <h2>Terms and conditions</h2>
+        <p>Review your items, current prices and delivery details before placing an order. Prices are shown in Indian rupees.</p>
+    </section>
+    <section class="mt-4" id="rewards">
+        <h2>FMart rewards</h2>
+        <p>FMart does not currently offer a rewards programme. Browse the <a href="{% url 'catalog:index' 'all' %}?on_sale=on">current catalogue offers</a>.</p>
+    </section>
+    <section class="mt-4" id="gift-cards">
+        <h2>Gift cards</h2>
+        <p>Gift card purchases and redemption are currently unavailable.</p>
+    </section>
+    <section class="mt-4" id="news">
+        <h2>Store updates</h2>
+        <p>Browse <a href="{% url 'catalog:index' 'all' %}?on_sale=on">current offers</a> on selected furniture and home décor.</p>
+    </section>
+    <section class="mt-4" id="careers">
+        <h2>Careers</h2>
+        <p>There are currently no open roles.</p>
+    </section>
+    <section class="mt-4" id="partnerships">
+        <h2>Partnerships</h2>
+        <p>Vendor applications are currently closed.</p>
+    </section>
+</article>
+{% endblock %}

@@ -1,0 +1,20 @@
+# Python
+__pycache__/
+*.py[cod]
+.pylintrc
+
+# Virtual Environment
+venv/
+.venv/
+
+# IDE
+.idea
+
+.env
+
+db.sqlite3
+media/
+staticfiles/
+# OS
+.DS_Store
+Thumbs.db
